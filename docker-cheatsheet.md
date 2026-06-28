@@ -18,9 +18,6 @@ docker run hello-world
 # 2. Image
 
 # Xem tất cả image
-docker images
-
-# Hoặc
 docker image ls
 
 # Tải image từ Docker Hub
@@ -30,7 +27,7 @@ docker pull nginx
 docker rmi nginx
 
 # Xóa image theo ID
-docker rmi IMAGE_ID
+docker rmi -f IMAGE_ID
 
 # Build image từ Dockerfile
 docker build -t my-app .
